@@ -1,0 +1,21 @@
+{
+    "m" : 50,
+    "m_test" : 10,
+    "p" : 2,
+    "n" : 2000,
+    "local_model_init": false,
+    "participation_rate":1,
+    "Gp": 0.25,
+    "graph": "er",
+    "agg": "seq",
+
+    "num_epochs": 150,
+
+    "batch_size":50,
+    "tau":10,
+    "lr":0.25,
+
+    "data_seed":0,
+    "train_seed":0,
+    "project_dir": "output"
+}

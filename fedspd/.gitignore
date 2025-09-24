@@ -1,0 +1,9 @@
+__pycache__
+data
+logs
+outputs
+output/*
+output_*/*
+!output/res.py
+test.*
+test_*

@@ -1,0 +1,24 @@
+{
+    "m" : 100,
+    "m_test" : 20,
+    "p" : 2,
+    "n" : 1500,
+    "uneven": true,
+    "local_model_init": false,
+    "Gp": 0.1,
+    "graph": "er",
+    "agg": "seq",
+
+    "h1": 512,
+
+    "num_epochs": 150,
+
+    "batch_size":100,
+    "tau":5,
+    "lr":0.1,
+
+    "data_seed":10,
+    "train_seed":10,
+    "config_override":"",
+    "project_dir": "output_dfca_gi"
+}
